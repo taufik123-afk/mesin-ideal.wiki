@@ -1,1 +1,1 @@
-Welcome to the mesin-ideal wiki!
+Welcome to the taufik wiki!
